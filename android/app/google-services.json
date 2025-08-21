@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "74409877732",
+    "project_id": "diary15m",
+    "storage_bucket": "diary15m.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:74409877732:android:7e2cd17c6d6a27a43d0cf1",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "74409877732-h3k8u5dtp5j44i518em1t0frkqh92v9r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app",
+            "certificate_hash": "3f82aac59afcb6e1b2cd8e9e6151c61aab46d35c"
+          }
+        },
+        {
+          "client_id": "74409877732-bcfb8koickues0fq5a9ioplcibgr1vsv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU0Z2O4qZahvqRY3RrkscfPGDNb7rRwhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "74409877732-bcfb8koickues0fq5a9ioplcibgr1vsv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
